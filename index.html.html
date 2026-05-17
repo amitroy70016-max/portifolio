@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fitness App - Amit Roy</title>
+    
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="theme-color" content="#2563eb">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            -webkit-tap-highlight-color: transparent;
+        }
+        body {
+            background-color: #f0f6ff;
+            color: #1e293b;
+            line-height: 1.5;
+            padding-bottom: 70px; /* Space for bottom nav */
+            display: flex;
+            justify-content: center;
+        }
+        .app-shell {
+            width: 100%;
+            max-width: 500px;
+            background: #ffffff;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            box-shadow: 0 0 30px rgba(0,0,0,0.05);
+        }
+        
+        header {
+            background-color: #ffffff;
+            color: #2563eb;
+            text-align: center;
+            padding: 30px 20px;
+            border-bottom: 1px solid #e2e8f0;
+        }
+        header h1 {
+            font-size: 1.6rem;
+            font-weight: 800;
+        }
+        header p {
+            font-size: 1rem;
+            opacity: 0.8;
+            margin-top: 5px;
+            font-weight: 500;
+        }
+
+        .main-container {
+            flex: 1;
+            padding: 20px;
+        }
+
+        .card {
+            background: white;
+            padding: 20px;
+            border-radius: 16px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.03);
+            margin-bottom: 15px;
+            border: 1px solid #f1f5f9;
+        }
+        .card h2 {
+            color: #1d4ed8;
+            margin-bottom: 12px;
+            font-size: 1.3rem;
+            font-weight: 700;
+        }
+
+        .highlight-text {
+            color: #2563eb;
+            font-weight: bold;
+        }
+
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(110px, 1fr));
+            gap: 10px;
+            margin-top: 10px;
+        }
+        .skill-tag {
+            background: #dbeafe;
+            color: #1d4ed8;
+            padding: 9px 12px;
+            border-radius: 12px;
+            text-align: center;
+            font-weight: 600;
+            font-size: 0.85rem;
+        }
+
+        ul {
+            list-style-type: none;
+        }
+        li {
+            margin-bottom: 8px;
+            display: flex;
+            align-items: center;
+        }
+        li::before {
+            content: '✓';
+            color: #2563eb;
+            margin-right: 10px;
+            font-weight: bold;
+        }
+
+        /* Bottom Nav App-like */
+        .bottom-nav {
+            position: fixed;
+            bottom: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 100%;
+            max-width: 500px;
+            height: 65px;
+            background-color: white;
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            box-shadow: 0 -4px 15px rgba(0,0,0,0.06);
+            border-top-left-radius: 18px;
+            border-top-right-radius: 18px;
+            z-index: 1000;
+        }
+        .nav-item {
+            text-align: center;
+            color: #64748b;
+            font-size: 0.8rem;
+            text-decoration: none;
+            cursor: pointer;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            transition: color 0.2s ease;
+        }
+        .nav-item.active {
+            color: #2563eb;
+            font-weight: bold;
+        }
+        .nav-icon {
+            font-size: 1.4rem;
+            display: block;
+            margin-bottom: 4px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="app-shell">
+        <header>
+            <h1><span class="highlight-text">Amit Roy</span>'s Fitness Web</h1>
+            <p>Tutor | Student | Siliguri, India</p>
+        </header>
+
+        <div class="main-container">
+            <div class="card">
+                <h2>About Me</h2>
+                <p>Hello! I am <span class="highlight-text">Amit Roy</span>, a 2nd-year (4th semester) student at Surya Sen Mahavidyalaya, Siliguri, West Bengal, India. My primary occupation is tutoring small children. I have a great passion for computer technology and software skills, and I am currently working on this fitness web project to showcase interactive front-end development.</p>
+            </div>
+
+            <div class="card">
+                <h2>Education</h2>
+                <ul>
+                    <li><span class="highlight-text">College:</span> Surya Sen Mahavidyalaya</li>
+                    <li><span class="highlight-text">Higher Secondary:</span> Nil Nalini Vidyamandir</li>
+                    <li><span class="highlight-text">Madhyamik:</span> Salugara High School</li>
+                    <li><span class="highlight-text">Primary Education:</span> Nirmala Convent School</li>
+                </ul>
+            </div>
+
+            <div class="card">
+                <h2>Technical Skills</h2>
+                <div class="skills-grid">
+                    <div class="skill-tag">Tally Prime</div>
+                    <div class="skill-tag">Microsoft Word</div>
+                    <div class="skill-tag">Excel</div>
+                    <div class="skill-tag">PowerPoint</div>
+                    <div class="skill-tag">Video Editing</div>
+                    <div class="skill-tag">HTML & CSS</div>
+                </div>
+            </div>
+
+            <div class="card">
+                <h2>Ongoing Certification</h2>
+                <p>I am actively pursuing an <em>Office Executive Associate</em> course at <strong>EDUHEALIT PRIVATE LIMITED</strong> to further enhance my professional and administrative skill set.</p>
+            </div>
+
+        </div>
+
+        <div class="bottom-nav">
+            <a class="nav-item active"><span class="nav-icon">🏠</span>Home</a>
+            <a class="nav-item"><span class="nav-icon">💼</span>Skills</a>
+            <a class="nav-item"><span class="nav-icon">📊</span>Dashboard</a>
+            <a class="nav-item"><span class="nav-icon">👤</span>Profile</a>
+        </div>
+    </div>
+
+</body>
+</html>
